@@ -52,13 +52,13 @@ simd_sum
 ```
 
 ## 5
-Online normalizer calculation for softmax
+online normalizer calculation for softmax
 ```
 exp(data - global_max) = exp(data - local_max) * exp(local_max - global_max)
 ```
 
 ## 6
-vector
+simd
 ```
 float4
 ```
@@ -93,4 +93,4 @@ thread 1 exp(d4 - max) / sum
 ```
 
 # perf
-![perf](perf.png)
+![perf](perf.svg)
